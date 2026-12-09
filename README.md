@@ -27,6 +27,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0485-max-consecutive-ones](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0977-squares-of-a-sorted-array) |
@@ -188,6 +189,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0020-valid-parentheses) |
+| [0739-daily-temperatures](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Simulation
@@ -228,4 +230,8 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0169-majority-element) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
