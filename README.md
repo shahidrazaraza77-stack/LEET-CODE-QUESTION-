@@ -103,6 +103,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0560-subarray-sum-equals-k](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1189-maximum-number-of-balloons](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1189-maximum-number-of-balloons) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -171,6 +172,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0387-first-unique-character-in-a-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0443-string-compression) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1189-maximum-number-of-balloons](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1189-maximum-number-of-balloons) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -232,6 +234,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0169-majority-element](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0387-first-unique-character-in-a-string) |
+| [1189-maximum-number-of-balloons](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1189-maximum-number-of-balloons) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
