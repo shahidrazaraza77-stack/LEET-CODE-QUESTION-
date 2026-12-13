@@ -98,6 +98,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0141-linked-list-cycle](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -165,6 +166,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0125-valid-palindrome](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0443-string-compression) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -226,6 +228,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -234,4 +237,8 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0739-daily-temperatures) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
