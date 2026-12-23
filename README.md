@@ -26,6 +26,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0283-move-zeroes](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0560-subarray-sum-equals-k) |
+| [0643-maximum-average-subarray-i](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0904-fruit-into-baskets) |
@@ -187,6 +188,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0904-fruit-into-baskets) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
