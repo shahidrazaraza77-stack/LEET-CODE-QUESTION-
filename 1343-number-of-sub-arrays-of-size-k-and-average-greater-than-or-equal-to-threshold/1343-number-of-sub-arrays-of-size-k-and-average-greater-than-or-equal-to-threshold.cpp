@@ -1,30 +1,28 @@
 class Solution {
 public:
-    int numOfSubarrays(vector<int>& arr, int k, int threshold) {
+    int numOfSubarrays(vector<int>& nums, int k, int threshold) {
 
-        int left = 0;
-        int sum = 0;
-        int ans = 0;
+        int n=nums.size ();
+        int left =0;
+        int sum =0;
+        int count =0;
 
-        for (int right = 0; right < arr.size(); right++) {
 
-            // Add current element
-            sum += arr[right];
+        for (int i =0;i<n;i++){
+            sum+=nums[i];
 
-            // Window size becomes k
-            if (right - left + 1 == k) {
+            if (i-left+1==k){
+                if (sum/k>=threshold ){
+                    count ++;
 
-                // Check average >= threshold
-                if (sum >= threshold * k) {
-                    ans++;
                 }
 
-                // Remove left element
-                sum -= arr[left];
-                left++;
-            }
-        }
+                sum-=nums[left];
 
-        return ans;
+                left ++;
+
+            }
+        }return count ;   
+        
     }
 };
