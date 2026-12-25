@@ -30,6 +30,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0704-binary-search](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0739-daily-temperatures) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0904-fruit-into-baskets](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0977-squares-of-a-sorted-array) |
@@ -76,6 +77,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1004-max-consecutive-ones-iii) |
 ## Math
 |  |
@@ -267,4 +269,8 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0509-fibonacci-number) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
