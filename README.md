@@ -16,6 +16,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0053-maximum-subarray](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0057-insert-interval) |
+| [0074-search-a-2d-matrix](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -75,6 +76,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0704-binary-search) |
@@ -279,4 +281,5 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0048-rotate-image) |
+| [0074-search-a-2d-matrix](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
