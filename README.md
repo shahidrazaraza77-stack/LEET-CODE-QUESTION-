@@ -14,6 +14,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0035-search-insert-position](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0074-search-a-2d-matrix) |
@@ -223,6 +224,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0054-spiral-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Linked List
 |  |
@@ -281,5 +283,6 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
