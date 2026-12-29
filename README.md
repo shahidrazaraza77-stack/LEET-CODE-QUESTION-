@@ -12,6 +12,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | [0027-remove-element](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0057-insert-interval) |
@@ -84,6 +85,7 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 | ------- |
 | [0007-reverse-integer](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0509-fibonacci-number) |
@@ -273,4 +275,8 @@ This repository contains my solutions to LeetCode problems solved in C++. It ser
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0852-peak-index-in-a-mountain-array) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/shahidrazaraza77-stack/LEET-CODE-QUESTION-/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
